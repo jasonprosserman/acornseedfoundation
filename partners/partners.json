@@ -5,7 +5,7 @@
       "slug": "black-esteem",
       "name": "Black E.S.T.E.E.M.",
       "url": "https://www.blackesteem.org/",
-      "tagline": "Hands-on STEM, leadership, and entrepreneurship programs building confidence and career pathways for Black girls ages 10–16 across the GTA.",
+      "tagline": "Hands-on STEM, leadership, and entrepreneurship programs building confidence and career pathways for Black girls across Ontario.",
       "tags": [
         "STEM education",
         "Black girls",
@@ -15,18 +15,18 @@
       "term": "2026–2031",
       "led_by": "Shayle Graham, CEO and Founder",
       "offers": [
-        "Hands-on STEM workshops and camps",
-        "Leadership and mentorship programs",
-        "Entrepreneurship training for teens",
-        "Exposure to Black women in science, technology, engineering, and business"
+        "Coding, robotics, and hands-on STEM workshops",
+        "Week-long immersive programs, including Black Girl Boss Academy for STEM entrepreneurship",
+        "Her Flight Path, an 11-month aviation cohort for girls aged 14 to 18",
+        "Networking and leadership events with Black women in STEM and business"
       ],
-      "what": "Black E.S.T.E.E.M. (Entrepreneurs, Scientists, Technologists, Engineers, Economists, Mathematicians) runs hands-on programs where Black girls build, code, experiment, pitch, and lead. Workshops and camps are paired with a network of mentors drawn from the fields the girls are being introduced to.",
-      "why": "The organization runs on a \"for us, by us\" principle: founded by an educator, rooted in the community they serve, and focused on access, opportunity, and long-term economic mobility. By their own reporting they have grown from 50 girls to a network of more than 500, with 98% program completion and alumni going on to post-secondary STEM, on a modest budget. They list partnerships with Apple, Microsoft, the Ontario Science Centre, and local universities.",
+      "what": "Black E.S.T.E.E.M. (Entrepreneurs, Scientists, Technologists, Engineers, Economists, Mathematicians) runs hands-on programs where Black girls build, code, experiment, and lead. Each program connects girls with Black women working in the fields they are exploring. The aim is to build interest and confidence early, because Black women remain underrepresented in STEM careers.",
+      "why": "The organization runs on a \"for us, by us\" principle and is rooted in the community it serves. It was founded in 2020 by educator Shayle Graham and three co-founders. By their own reporting, they have grown from serving 50 girls to a network of more than 500, with a 98% program completion rate.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "",
+      "funding": "In summer 2025 they ran Black Girls Set Sail with Broad Reach, a week-long sailing and STEM program for girls aged 12 to 15. They are a community partner in the University of Toronto Scarborough's [Day in the Life](https://www.aspo.utoronto.ca/aspo-funded-programs/ditl-esteem-gkm/) program, which brings middle school students to campus. They took part in the Ontario Science Centre's Celebrate Black Excellence event in September 2025. In February 2026 they led a hands-on health science session at Harbourfront Centre's Kuumba Family Sundays.",
       "numbers": [],
       "donate": "https://www.blackesteem.org/",
       "contact": "",
@@ -46,29 +46,29 @@
       "term": "2026–2031",
       "led_by": "Grace Chan, Executive Director",
       "offers": [
-        "Free homemade meals delivered to community housing sites",
-        "On-site food banks",
-        "Partnerships with frontline agencies already working in each building"
+        "Free homemade meals delivered through frontline partner agencies",
+        "On-site food banks in community housing",
+        "Community lunches that bring neighbours together"
       ],
-      "what": "MIND Program (Moving In New Directions) brings food to where people already are. They work through frontline organizations at community housing and shelter sites in Toronto, including Toronto Community Housing buildings in Scarborough, delivering free homemade meals and running on-site food banks. The people they reach include refugees, seniors, and low-income housed and unhoused individuals and families. The program is built around the dignity of the people receiving the meals.",
-      "why": "Almost [one in four Ontario households](https://www.publichealthontario.ca/-/media/Documents/F/25/food-insecurity-food-affordability.pdf) experiences food insecurity. MIND's answer is a partnership rather than another food bank. They work with frontline medical, mental health, and social service teams that lack the facilities, certifications, or budgets to feed the people they serve. MIND reports that meals at one harm-reduction hub tripled the number of people seeking its services, and that supply partnerships have cut their cost per meal by three-quarters. Their director has deliberately kept the organization from \"chasing the same piece of pie.\" They were recently featured in Toronto Foundation's [Good to Give Guide](https://torontofoundation.ca/goodtogive2026/#charities).",
+      "what": "MIND Program (Moving In New Directions) brings food to where people already are. They work through frontline organizations at community housing and shelter sites in southwest Scarborough and downtown Toronto. The people they reach include refugees, seniors, and low-income housed and unhoused individuals and families. The program is built around the dignity of the people receiving the meals.",
+      "why": "Almost [one in four Ontario households](https://www.publichealthontario.ca/-/media/Documents/F/25/food-insecurity-food-affordability.pdf) experiences food insecurity. MIND's answer is a partnership rather than another food bank. They feed the clients of frontline medical, mental health, and social service teams that lack the facilities, certifications, or budgets to do it themselves. In a 2025 participant survey, MIND reports that every respondent said their food security improved and 60% reported better mental well-being.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "",
+      "funding": "In 2025 MIND grew from 2 to 7 frontline partners, according to their year-end update. United Way Greater Toronto has made a three-year funding commitment, and Toronto Foundation awarded them a 2025 Vital Signs Grant. In 2026 they moved their cooking into a professional kitchen at Grace Place Food Bank in Scarborough. They also launched a weekly lunch with CMHA Scarborough at a Toronto Community Housing building. United Way profiled their work in June 2026, and they are listed in Toronto Foundation's 2026 [Good to Give Guide](https://torontofoundation.ca/goodtogive2026/#charities).",
       "numbers": [
         {
-          "value": "17,000+",
-          "label": "free meals distributed in 2025, as of November"
+          "value": "19,000+",
+          "label": "free meals distributed in 2025, per Toronto Foundation"
         },
         {
-          "value": "7",
-          "label": "frontline partner organizations in 2025"
+          "value": "1,650",
+          "label": "people served in 2025"
         },
         {
           "value": "$1.23",
-          "label": "grocery cost per meal, down from $4.86 in 2024"
+          "label": "out-of-pocket cost per meal in 2025"
         }
       ],
       "donate": "https://www.mindprogram.org/donate",
@@ -87,21 +87,35 @@
       ],
       "cohort": "2026–2031",
       "term": "2026–2031",
-      "led_by": "Grace Udodong, Executive Director",
+      "led_by": "Grace Udodong, Founder and Executive Director",
       "offers": [
         "Oasis House transitional homes in Oakville",
-        "A resource centre for youth not in residence",
-        "Case management, life skills, and housing search support",
-        "A path to permanent housing, with follow-up after move-out"
+        "The Oasis Youth Resource Centre, for youth aged 16 to 29",
+        "Case management, mentorship, and life skills training",
+        "Culturally responsive mental health support",
+        "Support that continues after youth move out"
       ],
-      "what": "Oasis Youth Care Programs runs transitional homes for young people who have nowhere stable to live. By their own account, they surround that housing with the support it takes to leave it well. Oasis is based in Oakville and serves Halton and Peel, suburbs where youth homelessness is real but services are thin.",
-      "why": "Oasis describe themselves as Halton's only intentionally Black-led, Black-serving youth housing program, and they meet an urgent need: youth aging out of child protection with nowhere stable to go. Their model is the evidence-based Foyer approach, which pairs housing with mentorship and skills rather than treating a bed as the whole answer. They report that 90% of the young people who complete the program move on to permanent housing without re-entering the shelter system. By their count, referrals far outnumber the places they have, and they have housed 21 young people over six years.",
+      "what": "Oasis Youth Care Programs runs transitional homes in Oakville for young people experiencing homelessness. Their Housing, Empowerment, and Mentorship model surrounds that housing with the support it takes to leave it well. They serve youth across Halton and Peel.",
+      "why": "Oasis focuses on Black and racialized youth, including young people leaving the child welfare and youth justice systems with nowhere stable to go. Their work follows the evidence-based Foyer model, which pairs housing with mentorship and skills rather than treating a bed as the whole answer.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "",
-      "numbers": [],
+      "funding": "Halton Region's Community Investment Fund supported Oasis in 2022, 2024, and 2025. In 2026 it awarded them $185,592 over three years for culturally responsive mental health and case management support for youth leaving Oasis homes or at risk of homelessness.",
+      "numbers": [
+        {
+          "value": "80%",
+          "label": "of residents move to independent living, work, or school within 18 to 24 months (website, 2026)"
+        },
+        {
+          "value": "90%",
+          "label": "of youth report feeling safer and more stable within six months (website, 2026)"
+        },
+        {
+          "value": "10+",
+          "label": "transitional beds (website, 2026)"
+        }
+      ],
       "donate": "https://www.oasisyouthcare.org/",
       "contact": "",
       "photo": ""
@@ -110,7 +124,7 @@
       "slug": "power-to-girls-foundation",
       "name": "Power to Girls Foundation",
       "url": "https://www.powertogirls.com/",
-      "tagline": "School-based mentorship, leadership, and wellness programming that builds sisterhood and self-worth for Black girls and young women across the GTA.",
+      "tagline": "Mentorship, leadership and wellness programming for Black and marginalized girls in the Greater Toronto Area and Ghana.",
       "tags": [
         "Mentorship",
         "Black girls",
@@ -120,20 +134,34 @@
       "term": "2026–2031",
       "led_by": "Aisha Addo, Founder",
       "offers": [
-        "School-based mentorship circles",
-        "Leadership and wellness programming",
-        "Annual conferences and summer opportunities",
-        "The MY Power app",
-        "Research on the experiences of Black girls in Ontario schools"
+        "The GIRLs (Growing Independent Resilient Ladies) program in schools",
+        "Personal development, mental health, and tech and entrepreneurship programming",
+        "A Summer Program and an Ambassador Program",
+        "The annual Power of a Girl Conference",
+        "The Power Talks Podcast",
+        "Research on Black girls' experiences in Ontario schools"
       ],
-      "what": "Power to Girls runs mentorship and leadership programs inside schools, where Black girls spend most of their day and where, too often, they are overlooked or stereotyped. Programs are built around sisterhood: small circles, consistent mentors, and space to be a whole person.",
-      "why": "Few programs in the city are both gender-specific and culturally relevant. Power to Girls is designed with the girls themselves, and girls who were mentored come back as mentors. By their own count they have reached more than 10,000 girls since 2011. They run programs in schools, with more schools waiting to join, and hold an annual conference of 300 or more. They have also published their own research with 245 Black girls and femmes on their experience of Ontario schools.",
+      "what": "Power to Girls supports Black and marginalized girls aged 13 to 20, according to the NBA Foundation. Its GIRLs program runs as 24 weekly, hour-long extracurricular sessions in schools in lower-income Toronto communities. The program is youth-led and Black-led, with young facilitators and mentors working alongside the girls.",
+      "why": "Aisha Addo founded Power to Girls at 17, and the organization has grown up alongside the girls it serves. Past participants now work on its staff, and a Youth Ambassador group advises on its programs. It has also redesigned GIRLs using findings from its own research, which few grassroots groups can do.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "",
-      "numbers": [],
+      "funding": "Recent public successes show funders backing its growth. The Laidlaw Foundation's Youth Action Fund lists a $300,000 grant for the GIRLs program, with up to 300 girls taking part over three years ([Laidlaw Foundation](https://laidlawfdn.org/project/black-girls-elevating-their-voices-for-change-in-the-education-system/)). An NBA Foundation partnership running to early 2026 aimed to reach more than 500 youth. Its financial literacy workshop series drew more than 100 girls in early 2025 ([NBA Foundation](https://www.nba.com/news/foundation-friday-shaping-the-future-one-woman-at-a-time), March 2025).",
+      "numbers": [
+        {
+          "value": "10,000+",
+          "label": "girls reached in Canada and Ghana since 2011 (their website, 2026)"
+        },
+        {
+          "value": "245",
+          "label": "Black girls and femmes in their 2022–2024 research study"
+        },
+        {
+          "value": "77%",
+          "label": "of study participants said race affected their education (2024 report)"
+        }
+      ],
       "donate": "https://www.powertogirls.com/",
       "contact": "",
       "photo": ""
@@ -152,20 +180,30 @@
       "term": "2026–2031",
       "led_by": "Sherron Grant, Executive Director and Co-founder; Clovis Grant, Co-founder",
       "offers": [
-        "Peer support circles for caregivers",
+        "Virtual Parent/Caregiver Connect meetings, in the daytime and evening",
         "One-to-one help navigating services and funding",
-        "Workshops and a caregiver toolkit in English and French",
-        "Community events that bring isolated families together",
+        "A caregiver handbook and toolkit in English and French",
+        "An online resource directory",
+        "In-person and hybrid gatherings for families",
         "Advocacy within the disability and education systems"
       ],
-      "what": "Sawubona is a Zulu greeting that means \"I see you.\" The organization was founded by parents who found that disability services were not built with Black families in mind, and who wanted a place where families like theirs could be seen. Through peer support circles, one-to-one navigation support, workshops, and community gatherings, they equip caregivers to advocate for their family members inside systems that are often hard to move.",
-      "why": "Their co-founders are parents of an adult child with special needs, and they have run the organization as unpaid volunteers while steadily professionalizing it. They report reaching more than 300 caregivers, and they have completed an external evaluation, drafted a five-year plan, and earned a national caregiving award. The caregivers named the organization and set its agenda; it is theirs.",
+      "what": "Sawubona is a Zulu greeting that means \"I see you.\" The organization began in November 2020 as the Black Parents Support Group. Its co-founders, Black caregivers of a child with a disability, struggled to find support that fit their family. Through peer meetings, navigation help, workshops and gatherings, Sawubona equips caregivers to advocate inside systems that are often hard to move.",
+      "why": "Sawubona fills a gap that larger disability services have left open. The co-founders built it as volunteers while steadily professionalizing it. They have completed an external evaluation and developed a strategic plan for 2026 to 2031. Caregivers chose the organization's name and help shape what it works on.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "",
-      "numbers": [],
+      "funding": "Sawubona won the Caregiver Community Organization Award at the 2025 Canadian Caregiving Awards of Excellence ([ILR Today](https://ilrtoday.ca/?p=467654), November 2025). The award recognizes grassroots groups that fill gaps in local services. The co-founders were also honoured with a 2025 EKO tribute award for leadership ([EKO tribute](https://ekootp.bluelemonmedia.com/2025tribute-sherronandclovisgrant)).",
+      "numbers": [
+        {
+          "value": "250+",
+          "label": "families helped, as reported in 2025"
+        },
+        {
+          "value": "40",
+          "label": "families at the first online meeting, November 2020"
+        }
+      ],
       "donate": "https://www.sawubonaacs.org/",
       "contact": "",
       "photo": ""
@@ -188,25 +226,21 @@
         "Fresh, affordable produce for the neighbourhood",
         "Youth and community programming on the land"
       ],
-      "what": "Black Creek Community Farm is a working farm in Jane and Finch, one of Toronto's most diverse and least-served neighbourhoods. They grow food for the community, employ and train local residents and youth, and use the land as a gathering place for education, culture, and food justice work.",
-      "why": "Black Creek Community Farm has strong, dynamic leadership, a community kitchen, a real focus on accessibility, and a breadth of programming backed by early revenue-generating work. Few organizations combine all of that on a single site, and it is led from within the neighbourhood it serves.",
+      "what": "Black Creek Community Farm is an eight-acre urban farm at Jane Street and Steeles Avenue, in Toronto's Jane and Finch neighbourhood. They describe it as Toronto's largest urban farm. They grow certified organic food for the community, employ and train local youth, and use the land as a gathering place for education, culture and food justice work.",
+      "why": "When we partnered with them in 2021, Black Creek Community Farm stood out for strong, dynamic leadership and a real focus on accessibility. They also offered a breadth of programming backed by early revenue-generating work.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "The farm reported growing 22,000 pounds of produce in 2021, distributed through their sliding-scale Harvest Share program and farm stands. Their Urban Harvest partnership with the City redistributed more than 2,900 kg of food to local food banks and programs, reaching nearly 700 households. They have launched a Land Stewardship Program rooted in Indigenous and diasporic knowledge, and a Youth Program for Black, Indigenous, and racialized youth from Jane-Finch. They have also joined the Nourish Leadership Anchor Cohort on food and health.",
+      "funding": "The farm reports engaging about 7,500 community members through programs, events and workshops, including more than 200 food and agriculture workshops. It has donated 3,066 lb of produce to four community food banks, fridges and events. With FoodShare and Rexdale Community Health Centre, it delivers the City of Toronto's Urban Harvest program, which rescues surplus backyard produce. In January 2025 the farm released plans for a $5.6 million [Community Kitchen and Resilience Hub](https://apos-aka-blackcreek-prod.s3.ca-central-1.amazonaws.com/attachments/dezw6uzd2eu56mmf9pddov46-bccf-community-kitchen-resilience-hub-2025-summary-1-1-1.pdf). In September 2026, CP24 featured it as a Community Champion. It also runs a Youth Program for BIPOC youth aged 15 to 29 and a Land Stewardship pilot.",
       "numbers": [
         {
-          "value": "22,000 lb",
-          "label": "produce grown in 2021"
+          "value": "31,046 lb",
+          "label": "produce harvested, as reported on their website (2026)"
         },
         {
-          "value": "2,900 kg",
-          "label": "redistributed to food banks and programs"
-        },
-        {
-          "value": "~700",
-          "label": "households reached"
+          "value": "60+",
+          "label": "youth jobs, training and leadership roles (2026)"
         }
       ],
       "donate": "https://www.canadahelps.org/en/dn/32601",
@@ -227,29 +261,26 @@
       "term": "2023–2026",
       "led_by": "",
       "offers": [
-        "Legal advice and representation for organizers and movements",
-        "Know-your-rights education",
-        "Support for tenant and community campaigns"
+        "Free legal support for tenant unions, including rent strikes and Landlord and Tenant Board cases",
+        "Protest defence and support for political expression",
+        "Legal support for worker organizing and encampment residents",
+        "Know-your-rights trainings and legal education"
       ],
-      "what": "Community Justice Collective is a movement lawyering organization. They provide legal support to the organizers, tenant groups, and grassroots campaigns that larger legal clinics cannot take on. They do it as a partner in the work, not a service provider at arm's length.",
-      "why": "The people CJC defends are the ones institutions with money or power try to slow down through the legal process: tenant unions, encampment residents, mutual-aid groups, land defenders. When we met them they were a small team working from a donated office. By their own account, they stay with every client they take on. Before our partnership they had defended more than 80 tenants against eviction and had more than 20 encampment charges reversed. CJC decides for themselves whom they represent and how, and that independence is exactly why it works.",
+      "what": "Community Justice Collective is a group of Toronto lawyers who provide free legal support to organized communities. Their clients include tenants, workers, protesters and people fighting displacement. They practise movement lawyering, working alongside organizers on collective campaigns rather than taking isolated individual disputes. Founded in 2020, they were among Precedent magazine's 2021 Innovation Award honourees.",
+      "why": "CJC defends the people that institutions with money or power often try to slow down through the legal process. Tenant unions, encampment residents, mutual-aid groups and protesters rarely find politically aligned lawyers willing to stay with them for the long haul. CJC fills that gap. By choosing cases tied to collective organizing, they help each win reach beyond a single client.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "According to their annual reports, CJC has acted as counsel for rent strikes across the city. One precedent-setting win at 1440–1442 Lawrence Avenue West reversed an illegal eviction and compelled the landlord to fix the building. They report having influenced provincial bail-reform legislation. They have also partnered with U of T's Faculty of Law on a legal-tech tool for marginalized communities, mentored 13 aspiring lawyers, and launched Counsel Call, which became Canada's top \"How To\" podcast. They used part of our grant to pay tenant leaders to become organizers, and are now expanding into workers' rights.",
+      "funding": "Between 2023 and 2026, CJC lawyers worked with the York South-Weston Tenants Union in a rent strike at 1440–1442 Lawrence Avenue West. In 2024 the Landlord and Tenant Board issued an interim order requiring the landlord to make long-needed repairs. CJC co-director Aliah El-houni told CTV they knew of no other interim order like it from the board. CJC's lawyers also defend protesters and support worker organizing, and their team now includes four lawyers.",
       "numbers": [
         {
-          "value": "92%",
-          "label": "client satisfaction (2024)"
+          "value": "100+",
+          "label": "units ordered repaired under the 2024 Lawrence Ave W interim order"
         },
         {
-          "value": "100s",
-          "label": "tenants represented in rent strikes"
-        },
-        {
-          "value": "13",
-          "label": "law students mentored"
+          "value": "4",
+          "label": "lawyers on CJC's team (2026)"
         }
       ],
       "donate": "https://donorbox.org/support-the-cjc",
@@ -271,28 +302,28 @@
       "led_by": "",
       "offers": [
         "Large one-day service events bringing dozens of providers under one roof",
-        "Health care, ID, housing, employment, and legal supports on site",
+        "Dental and eye care, ID, housing help, legal aid, and hot meals on site",
         "A volunteer base drawn from across the city"
       ],
-      "what": "Homeless Connect Toronto runs events built around a single day. Someone who is homeless or close to it can see a doctor, replace lost ID, talk to a housing worker, get a haircut, and sit down for a meal. The idea is to bring the system to the person, once, in one place, instead of asking them to navigate it alone. Smaller Community Connect events and the Everyday Connect portal extend that through the year.",
-      "why": "Homeless Connect Toronto understands its niche and does not try to replicate what others do: the connection between a person and the services that already exist. Their peer-connector program is run entirely by people with lived experience of homelessness, and their director's stated goal is that everyone who works there is sustainably employed. They are lean, collaborative, and polished well beyond their resources.",
+      "what": "Homeless Connect Toronto runs events built around a single day. Someone who is homeless or close to it can get dental and eye care, replace lost ID, talk to a housing worker, and sit down for a meal. The idea is to bring the system to the person, once, in one place, instead of asking them to navigate it alone. Smaller Community Connect events and the 24/7 Everyday Connect portal extend that through the year.",
+      "why": "Homeless Connect Toronto understands its niche and does not try to replicate what others do. Its focus is the connection between a person and the services that already exist. Through PeerConnectTO, it trains people with lived experience of homelessness and hires them to support others. The organization is lean, collaborative, and polished well beyond its resources.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "According to their 2024 annual report, Homeless Connect's October 2024 one-stop-shop served a record 1,240 guests with 339 volunteers and 322 staff from 67 service organizations. PeerConnectTO has trained three groups of peer workers with lived experience of homelessness. The organization is also part of a St. Michael's study on whether peer support improves health outcomes. They ran matching campaigns around our grant and in 2024 secured $69,337 in new grants alongside $210,000 in renewed commitments.",
+      "funding": "Their 12th annual one-stop-shop, on October 26, 2025, brought more than 80 groups and more than 300 volunteers to the Mattamy Athletic Centre, [TMU reported](https://www.torontomu.ca/news-events/news/2025/11/toronto-homeless-connect-brings-free-services-to-thousands-at-tmu). According to their [2025 annual report](https://www.hctoronto.org/s/2025-HCT-Annual-Report_web.pdf), PeerConnectTO grew to 10 PeerConnectors that year. They made 1,413 connections with 169 tenants across six WoodGreen buildings. HCT also became a research partner with U of T's Dalla Lana School of Public Health, studying peer-delivered public health interventions. In 2024 they built their first-ever matching campaign around Acorn Seed's grant.",
       "numbers": [
         {
-          "value": "1,240",
-          "label": "guests at HCT11 (Oct 2024)"
+          "value": "1,011",
+          "label": "guests at the October 2025 one-stop-shop"
         },
         {
-          "value": "67",
-          "label": "service organizations on site at HCT11"
+          "value": "~10,000",
+          "label": "people served since 2013 (as of Nov 2025)"
         },
         {
-          "value": "13",
-          "label": "one-stop-shop events since 2013"
+          "value": "$306,539",
+          "label": "in new grants secured for 2025–26"
         }
       ],
       "donate": "https://www.hctoronto.org/donate",
@@ -303,7 +334,7 @@
       "slug": "enagb-indigenous-youth-agency",
       "name": "ENAGB Indigenous Youth Agency",
       "url": "https://enagb-iya.ca/",
-      "tagline": "Cultural, employment, life-skills, and wellness programs designed by and for Indigenous youth ages 12–29 in Toronto and across Ontario.",
+      "tagline": "Cultural, employment, life-skills and wellness programs for Indigenous youth ages 12 to 29, shaped through youth participation, in Toronto and across Ontario.",
       "tags": [
         "Indigenous youth",
         "Culture & wellness",
@@ -313,20 +344,29 @@
       "term": "2021–2023",
       "led_by": "",
       "offers": [
-        "Cultural programming and land-based learning",
+        "Cultural, social and recreational programming",
         "Employment and life-skills training",
-        "Holistic wellness and recreation",
+        "Harm reduction and housing support",
         "An EarlyON program for Indigenous families",
         "An annual cultural festival and competition powwow"
       ],
-      "what": "ENAGB (Eshkiniigjik Naandwechigegamig, Aabiish Gaa Binjibaaying) is an Indigenous-led youth agency in Toronto, working with young people aged 12 to 29 and, through its EarlyON program, with families of children up to age six. Their programs are built to grow self-esteem, confidence, skills, and self-determination, with culture at the centre.",
-      "why": "ENAGB is youth-led as well as youth-serving. Through a Youth Council with real authority, the young people they work with have a say in how the agency runs and where it focuses. The programming reflects it: culture, ceremony, and land-based learning sit alongside employment and life-skills work rather than being added on. They have since grown from a largely volunteer-run program into an agency working across Ontario without losing that youth-centred character.",
+      "what": "ENAGB (Eshkiniigjik Naandwechigegamig, Aabiish Gaa Binjibaaying) is an Indigenous youth agency based in Toronto, with sites across Ontario including Thunder Bay. It works with young people aged 12 to 29 and, through its EarlyON program, with families of children up to age six. Their programs are built to grow self-esteem, confidence, skills and self-determination, with culture at the centre.",
+      "why": "ENAGB is youth-led as well as youth-serving. A nine-member Youth Council guides its work, and in 2025 the agency opened four board seats to Indigenous youth aged 18 to 29. When we partnered with them in 2021, they were a largely volunteer-driven program. They have since grown into an agency working across Ontario without losing that youth-centred character.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "ENAGB has opened a West End location and runs land-based learning and ceremony at Memtigwaake Kinomaage Maawnjiding, a 2.7-acre cultural site on the Humber River. They secured $1 million over four years from the MLSE Foundation. They also deliver Right To Play's PLAY program, backed by a $900,000 commitment from Sun Life. In 2026 they launched a large-scale competition powwow at Woodbine Park.",
-      "numbers": [],
+      "funding": "ENAGB now runs youth drop-ins, EarlyON centres and a harm reduction and housing program across several Toronto sites. In 2025, Health Canada's Emergency Treatment Fund backed its harm reduction outreach to Indigenous youth in Toronto and Thunder Bay. The MLSE Foundation's four-year investment, starting in 2022, helped them reach more Indigenous youth across the province. They are also a community partner delivering Right To Play's PLAY program, which Sun Life backed with $900,000 over three years. In May 2026, they hosted their first Cultural Festival and Competition Powwow at Woodbine Park.",
+      "numbers": [
+        {
+          "value": "$2.45M",
+          "label": "Health Canada harm reduction funding, June 2025 to June 2026"
+        },
+        {
+          "value": "$1M",
+          "label": "MLSE Foundation investment over four years, from 2022"
+        }
+      ],
       "donate": "https://enagb-iya.ca/donate/",
       "contact": "",
       "photo": ""
@@ -345,18 +385,28 @@
       "term": "2021–2023",
       "led_by": "",
       "offers": [
-        "Drop-in and outreach services",
-        "Harm reduction supplies and support",
-        "Peer-led programming and advocacy"
+        "Street outreach and weekly drop-in programming",
+        "Case management, including help with health, legal, financial and family needs",
+        "HIV and harm reduction supplies, testing and education",
+        "Training for service providers, health care, legal and government workers"
       ],
-      "what": "Maggie's is run by and for sex workers. They provide harm reduction, drop-in support, outreach, and advocacy grounded in the principle that sex workers are the experts on their own safety and their own lives. They have done this work in Toronto for decades, through changes in law and in public opinion.",
+      "what": "Maggie's provides wrap-around services and supports to current and former sex workers across the GTA. They use an experientially led model that centres sex workers' own experience, insight and knowledge. Access to their programs does not depend on leaving sex work. They have done this work in Toronto for close to 40 years, through changes in law and in public opinion.",
       "why": "Maggie's serves one of the most neglected and vulnerable communities in the city, and advocates for the people within it who have the least choice. They are a small agency that takes on big things, and they have kept doing it through everything the last few years have thrown at them.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "Maggie's unionized in 2021. A 2023 fire caused at least $500,000 in damage to the building that housed their office. They closed their drop-in and moved their programming online and to temporary spaces. They secured $850,000 over five years from the Public Health Agency of Canada.",
-      "numbers": [],
+      "funding": "Maggie's staff unionized with CUPE in 2021. In September 2023, a fire badly damaged the building that housed their offices, causing at least $500,000 in damage overall. They closed the office and drop-in and moved programs online and to temporary spaces. Federal funders kept backing their HIV, harm reduction and community work, with agreements running to 2027. According to their website, programs and services are continuing as usual while their main office is renovated.",
+      "numbers": [
+        {
+          "value": "$850K",
+          "label": "Public Health Agency of Canada funding, 2022 to 2027"
+        },
+        {
+          "value": "$194K",
+          "label": "Canadian Heritage project funding, 2023 to 2025"
+        }
+      ],
       "donate": "https://www.maggiestoronto.org/donate-now",
       "contact": "",
       "photo": ""
@@ -365,7 +415,7 @@
       "slug": "the-reading-partnership",
       "name": "The Reading Partnership",
       "url": "https://readingpartnership.com/",
-      "tagline": "Builds literacy programs and resources for families and children in the Kingston-Galloway-Orton Park community of Scarborough.",
+      "tagline": "Builds free literacy programs that help families raise readers, starting in Scarborough's Kingston-Galloway/Orton Park.",
       "tags": [
         "Literacy",
         "Children & families",
@@ -375,29 +425,29 @@
       "term": "2023–2026",
       "led_by": "",
       "offers": [
-        "Parent-led early literacy programs",
-        "Reading resources and books for the home",
-        "Community events built around reading"
+        "Free early literacy programs that equip parents and caregivers",
+        "Books for the home through Dolly Parton's Imagination Library",
+        "Community literacy events such as The Next Chapter Festival"
       ],
-      "what": "The Reading Partnership works on the belief that parents are a child's first teachers. In Kingston-Galloway-Orton Park, they train and support parents to build reading into daily life, put books into homes, and run programs that make literacy a community project rather than a school-only one.",
-      "why": "Prevention is the point: better literacy leads to better outcomes in everything else. Their model is flexible, following families between in-person, online, and asynchronous programming as their housing changes, and they feed families so they can take part. Founded in 2011, they spent their early years on a shared platform and under a trusteeship before becoming an independent charity.",
+      "what": "The Reading Partnership was founded in 2011 in Scarborough's Kingston-Galloway/Orton Park. Its mission is to build community and cultivate a love of reading for children and families. Its programs equip parents and caregivers to teach reading at home, and every program is free. According to its Ashoka profile, it now works with 10 delivery partners, including Toronto Public Library, in Ontario and Nova Scotia.",
+      "why": "The Reading Partnership started as a response to a local gap. In 2011, 49% of Grade 3 students in Kingston-Galloway/Orton Park did not meet provincial reading standards, it reports. It puts parents at the centre of the solution. Its Reading Partnership for Black Parents program offers a culturally reflective space for Black families.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "The Reading Partnership launched their 2024–2027 strategic plan and a research collaboration with the Canadian Children's Literacy Foundation on the reading journeys of Black children in Canada. Camesha Cox was inducted into the Scarborough Walk of Fame and named an Ashoka Fellow. They used our grant as a match for their year-end appeal, raising $43,641.91 by Camesha's account. Supporters told her the match made them give more, and she has since shared the approach with the other partners in her cohort.",
+      "funding": "In 2024 The Reading Partnership launched The Next Chapter Festival at Scarborough Town Centre, and it returned in October 2025. In December 2025 the Canadian Children's Literacy Foundation published [Teaching Our Children to Read](https://childrensliteracy.ca/report-author/the-reading-partnership/), a report on the reading journey of Black children in Canada. The Reading Partnership created it with CCLF and Black Health Alliance. Founder Camesha Cox was inducted into the Scarborough Walk of Fame in 2024 and is an Ashoka Fellow. They used Acorn Seed's grant as the match for their 2023 year-end appeal.",
       "numbers": [
         {
-          "value": "$43,642",
-          "label": "raised with a matched year-end appeal"
+          "value": "1,500+",
+          "label": "people at the first Next Chapter Festival (2024)"
         },
         {
-          "value": "15",
-          "label": "years serving KGO families, since 2011"
+          "value": "2,600+",
+          "label": "free books given out at the 2024 festival"
         },
         {
-          "value": "$750k",
-          "label": "TD Ready Challenge grant to scale nationally"
+          "value": "89%",
+          "label": "of parents in their core program report a better attitude to reading in their children (Ashoka profile)"
         }
       ],
       "donate": "https://readingpartnership.com/donate/",
@@ -423,12 +473,12 @@
         "A platform for people with lived experience to shape policy"
       ],
       "what": "The Toronto Alliance to End Homelessness brings together the agencies, advocates, and people with lived experience who make up Toronto's homelessness response. They push for a system that ends homelessness rather than managing it. Their work is coordination, data, and advocacy, the connective tissue that individual shelters and programs cannot build alone.",
-      "why": "TAEH is the formally recognized non-Indigenous Community Advisory Board on housing and homelessness. A paid caucus of people with lived experience informs their strategic decisions, and an anti-oppression framework shapes how the whole sector works with TAEH.",
+      "why": "TAEH is the formally recognized non-Indigenous Community Advisory Board on housing and homelessness for the City of Toronto. A paid Caucus of people with lived experience is a permanent part of its governing structure. That gives the people most affected by homelessness a standing role in shaping the city's response.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "In November 2024 the City procured TAEH, with the Infrastructure Institute, to support applicants to the new $15 million Community Housing Pre-Development Fund. The work helps newer organizations develop rental and supportive housing. Their pre-budget submission to the federal government set out specific recommendations on housing funds, refugee settlement, and mental-health funding for homelessness services.",
+      "funding": "In November 2024 the City procured TAEH, with the Infrastructure Institute, to support applicants to the new $15 million Community Housing Pre-Development Fund. The work helped newer organizations plan rental and supportive housing. TAEH also published a [Roadmap for Pre-Development](https://taeh.ca/roadmap-for-pre-development) with a process manual, readiness checklists, and a model RFP. In May 2026 it urged City Council to plan supportive housing separately from affordable housing, starting at 838 Broadview Avenue. In October 2026 the boards and members of TAEH and the Toronto Shelter Network approved integrating the two organizations.",
       "numbers": [],
       "donate": "https://taeh.ca/",
       "contact": "",
@@ -438,7 +488,7 @@
       "slug": "toronto-black-farmers",
       "name": "Toronto Black Farmers & Food Growers Collective",
       "url": "https://torontoblackfarmersandfoodgrowerscollective.yourwebsitespace.com",
-      "tagline": "A collective of urban farmers and growers building a community food hub focused on food sovereignty, justice, and access to clean food.",
+      "tagline": "A Black-led collective of urban farmers growing healthy, culturally relevant food for Toronto communities, with a focus on food sovereignty and access.",
       "tags": [
         "Food sovereignty",
         "Black community",
@@ -448,18 +498,31 @@
       "term": "2021–2023",
       "led_by": "",
       "offers": [
-        "Urban growing sites and a community food hub",
-        "Training for new Black farmers and growers",
+        "Urban farmland at Downsview Park",
+        "A teaching garden and pop-up markets",
         "Culturally relevant produce for the community"
       ],
-      "what": "Toronto Black Farmers & Food Growers Collective grows food, trains growers, and builds the infrastructure of a community food hub rooted in Black food traditions. Their work is about sovereignty as much as supply: who owns the land, who grows the food, and who decides what the community eats.",
-      "why": "Toronto Black Farmers are excellent at the thing itself: growing good, locally grown, accessible food and teaching people to grow their own. Founders Jacqueline and Noel are among the most visible advocates for food justice in the city. It is a small organization doing front-line work with unusual integrity.",
+      "what": "Toronto Black Farmers & Food Growers Collective grows seasonal, culturally relevant vegetables such as callaloo, okra and Scotch bonnet peppers. They share food with community members in need and sell at the Afro-Caribbean Farmers Market in Little Jamaica, which they co-founded. Their work is about sovereignty as much as supply: who owns the land, who grows the food, and who decides what the community eats.",
+      "why": "When we partnered with them in 2021, the Collective was excellent at the thing itself. They grew good, locally grown, accessible food and taught people to grow their own. Co-founders Jacqueline Dwyer and Noel Livingston are prominent voices for Black food sovereignty in Toronto. It is a small organization doing front-line work.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "Toronto Black Farmers now provide produce year-round at their Downsview Park farm stand, and through the summer at the Afro-Caribbean Farmers Market. Since our partnership began they have added workshops, hands-on training, and youth farming programs.",
-      "numbers": [],
+      "funding": "Founded on a plot of just under 100 square metres in Downsview Park, the Collective now farms land in the park alongside Many Hands Urban Farm Collective. According to Agriculture and Agri-Food Canada, its urban farm feeds about 30 to 35 families. They also run a teaching garden and pop-up markets in areas with limited access to affordable food. Global News featured the Collective's work on food insecurity in October 2024. In June 2026, Elder Jacqueline Dwyer presented at The Grounding, a University of Guelph gathering on Black farmers in Canada.",
+      "numbers": [
+        {
+          "value": "2013",
+          "label": "year founded"
+        },
+        {
+          "value": "5,000+",
+          "label": "food hampers donated since the pandemic, as reported in 2024"
+        },
+        {
+          "value": "30 to 35",
+          "label": "families fed by the urban farm, as reported in 2024"
+        }
+      ],
       "donate": "https://torontoblackfarmersandfoodgrowerscollective.yourwebsitespace.com",
       "contact": "",
       "photo": ""
@@ -478,19 +541,28 @@
       "term": "2021–2023",
       "led_by": "",
       "offers": [
-        "A temporary healing lodge, operating now, with housing and cultural support",
+        "A healing lodge with 24/7 programming, where women can stay up to a year",
         "Daughters of the Earth, a 16-week day program for women on probation or bail",
-        "Help accessing subsidized housing, financial supports, and life-skills programming",
-        "The permanent healing lodge in Scarborough, under construction"
+        "Help finding and keeping housing, with life-skills programming based on the Seven Grandfather Teachings",
+        "The permanent healing lodge in Scarborough, nearing completion"
       ],
-      "what": "Thunder Woman Healing Lodge Society is building Toronto's first healing lodge for Indigenous women and 2SLGBTQIA+ people leaving prison: a place to live, heal, and reconnect with culture rather than a halfway house. The permanent lodge is a six-storey building at 2217 Kingston Road in Scarborough, with 12 lodge beds and 12 affordable transitional units. It is not yet open. In the meantime the society runs a temporary lodge and community programs. Their services are designed by Indigenous women and grounded in ceremony, community, and the understanding that incarceration is one chapter of a longer story.",
+      "what": "Thunder Woman Healing Lodge Society is building Ontario's first Indigenous-owned and led healing lodge for women. It will serve First Nations, Inuit and Métis 2SLGBTQIA+ women leaving the justice system, as a place to live, heal and reconnect with culture. The six-storey lodge at 2217 Kingston Road in Scarborough combines healing lodge beds with affordable transitional housing. Their services draw on cultural supports, traditional knowledge and the Seven Grandfather Teachings.",
       "why": "The organization is strong, grounded in Indigenous culture and ceremony, and no-nonsense in how they work. When delays pushed the permanent lodge's timeline out by years, they did not wait. They opened smaller, local services so they could keep serving women in the meantime, and have never stopped.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "When we first partnered in 2021, ground had been broken on the permanent lodge and the society was already running interim housing. They moved into a City-provided house in December 2022 and added a garden suite there in 2024. They launched Daughters of the Earth, and began developing Indigikwe, a social enterprise that will train up to 24 women a year. Building permits for the permanent lodge were issued in March 2025, and construction and fundraising for the final capital gap continue.",
-      "numbers": [],
+      "funding": "When we partnered with them in 2021, they had already broken ground on the permanent lodge and were running interim housing in a rented house. In 2022 City Council gave them a City-owned house on a 20-year nominal sublease, with City-funded repairs. It now operates as a healing lodge, and they opened a garden suite there in November 2024. In March 2026, Public Safety Canada announced five-year funding for their Maashkaawizii Kwe (Woman of Inner Strength) reintegration project. BMO's 2026 Indigenous partnerships report says construction of the permanent lodge is nearing completion.",
+      "numbers": [
+        {
+          "value": "$4.7M",
+          "label": "federal reintegration funding over five years, announced 2026"
+        },
+        {
+          "value": "24",
+          "label": "lodge beds and transitional units (12 of each) planned in the new building, per TWHLS (2023)"
+        }
+      ],
       "donate": "https://twhls.ca/support-us/",
       "contact": "",
       "photo": ""
@@ -509,27 +581,19 @@
       "term": "2023–2026",
       "led_by": "Sylvia Okonofua, Executive Director",
       "offers": [
-        "Black-centred counselling and therapy",
-        "Family and community support",
-        "Culturally responsive care for Black youth"
+        "Free one-on-one counselling for Black youth aged 12 to 25",
+        "Case management and crisis supports",
+        "Help for families navigating mental-health services",
+        "Workshops for organizations that serve Black youth"
       ],
-      "what": "Wanasah offers Black-centred mental-health care for young people and their families. The approach is built on care that is culturally responsive, close to home, and free of the barriers that keep families from asking for help.",
-      "why": "Wanasah began with Namarig Ahmed, who grew up in Regent Park. As she told it, when she asked local services who was specifically supporting Black youth with their mental health, she could not find anyone who was. She and co-founder Dr. Leslie Shanks built an agency where mothers are brought in first and young people are trained into staff roles.",
+      "what": "Wanasah offers Black-centric, trauma-informed mental-health care to young people and their families. Its services are free for residents of Regent Park and neighbouring areas. Translation is available in Arabic and Somali.",
+      "why": "Wanasah grew out of a volunteer-run peer mentorship program in Regent Park, and it was co-founded by a local resident. It still works alongside youth ambassadors from the community. Its team pairs community workers with clinicians, including a psychiatrist, a registered nurse and social workers. Few grassroots agencies combine roots this deep with clinical care.",
       "quote": {
         "text": "",
         "who": ""
       },
-      "funding": "During our partnership, Wanasah secured what grassroots organizations rarely do: $100,000 in core funding from Ontario's Ministry of Health. They launched a partnership with Unity Health at St. Michael's Hospital, added a counsellor and a trusted psychiatrist to the team, and consulted on Toronto Foundation's Vital Signs report. They report a group of 50 youth ambassadors, several of whom have become staff. In 2025 Namarig Ahmed received the King Charles III Coronation Medal.",
-      "numbers": [
-        {
-          "value": "50",
-          "label": "youth ambassadors"
-        },
-        {
-          "value": "$100k",
-          "label": "core funding from Ontario (2025)"
-        }
-      ],
+      "funding": "Between 2023 and 2026, larger institutions came to rely on Wanasah. In January 2025, Unity Health Toronto named it a partner in improving psychiatric assessment and follow-up for Black youth in Regent Park ([Unity Health](https://unityhealth.to/2025/01/update-on-our-efforts-to-improve-black-health-and-experiences-at-unity-health/)). By 2025, Public Safety Canada listed a Dixon Hall–Wanasah pilot for Black youth in Regent Park. Ontario's Ministry of Children, Community and Social Services funds it until March 31, 2028 ([Public Safety Canada](https://www.publicsafety.gc.ca/cnt/cntrng-crm/crm-prvntn/nvntr/dtls-en.aspx?i=10218)).",
+      "numbers": [],
       "donate": "https://www.canadahelps.org/en/charities/wanasah-mental-health-services-for-black-youth/",
       "contact": "",
       "photo": ""
