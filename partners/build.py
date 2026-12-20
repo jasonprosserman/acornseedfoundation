@@ -343,7 +343,7 @@ def directory_page(partners, logos, asf):
   <div class="wrap">
     <div class="eyebrow">Partners</div>
     <h1>The organizations we fund.</h1>
-    <p class="lede">Current partners receive a five-year, unrestricted grant; earlier partners received multi-year grants on the same terms. These pages are written by Acorn Seed Foundation from our work with each organization, and are theirs to share with other funders, press, or anyone curious about the work.</p>
+    <p class="lede">Current partners receive a five-year, unrestricted grant. Earlier partners received multi-year, unrestricted grants. These pages are written by Acorn Seed Foundation from our work with each organization, and are theirs to share with other funders, press, or anyone curious about the work.</p>
   </div>
 </section>
 
