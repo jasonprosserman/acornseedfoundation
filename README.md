@@ -22,6 +22,41 @@ GitHub Pages serves `main` from the repository root. The `CNAME` file binds the
 custom domain; do not delete it, or the site will fall back to the
 `*.github.io` address.
 
+## partners/
+
+Each partner has a profile page at `/partners/<slug>/` (for example
+`acornseedfoundation.com/partners/mind-program/`), and `/partners/` lists them all.
+Partners can link to their page from grant applications and decks.
+
+- `partners/partners.json` is the content: one entry per partner. Empty fields
+  (quote, funding, numbers, photo) are simply left off the page until the partner
+  fills in the questionnaire.
+- `partners/build.py` regenerates every page and `partners/partner.css` from that
+  file: `python3 partners/build.py` (standard library only, no install). The CSS
+  copies the design-system block out of `index.html`, so retune tokens there.
+- Logos are inlined from `source-assets/partner-logos/`; a partner photo goes in
+  the partner's folder and is referenced by filename in `photo`.
+- The pages are plain HTML and can be edited by hand, but the next build will
+  overwrite hand edits — put content changes in `partners.json`.
+
+### Editorial rules for the copy
+
+- **No run-on sentences.** Keep sentences under about 30 words. If one carries
+  more than two clauses, split it in two.
+- **Say each thing once.** A fact belongs in exactly one section: `what` is the
+  services, `why` is what sets the organization apart, `funding` is what they
+  have accomplished. Don't re-explain the services in `why`, and don't repeat a
+  figure that already appears elsewhere on the page.
+- **Attribute what you can't verify.** Figures from an organization's own
+  application or report read as "they report", "by their own count", or
+  "according to their annual reports".
+- **Write about the organization, not the foundation.** These pages exist so a
+  partner can send them to another funder.
+- Inline citations use `[label](https://url)` and open in a new tab.
+
+The home-page carousel links to these pages; each profile links out to the
+partner's own site.
+
 ## source-assets/
 
 Original PNGs for the foundation logo and partner logos. These are **not** used by
